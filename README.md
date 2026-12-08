@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/krishj004/Leetcode_dsa/tree/master/0204-count-primes) |
 | [0229-majority-element-ii](https://github.com/krishj004/Leetcode_dsa/tree/master/0229-majority-element-ii) |
 | [0260-single-number-iii](https://github.com/krishj004/Leetcode_dsa/tree/master/0260-single-number-iii) |
+| [0410-split-array-largest-sum](https://github.com/krishj004/Leetcode_dsa/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/krishj004/Leetcode_dsa/tree/master/0493-reverse-pairs) |
 | [0503-next-greater-element-ii](https://github.com/krishj004/Leetcode_dsa/tree/master/0503-next-greater-element-ii) |
 | [0518-coin-change-ii](https://github.com/krishj004/Leetcode_dsa/tree/master/0518-coin-change-ii) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0072-edit-distance](https://github.com/krishj004/Leetcode_dsa/tree/master/0072-edit-distance) |
 | [0118-pascals-triangle](https://github.com/krishj004/Leetcode_dsa/tree/master/0118-pascals-triangle) |
 | [0152-maximum-product-subarray](https://github.com/krishj004/Leetcode_dsa/tree/master/0152-maximum-product-subarray) |
+| [0410-split-array-largest-sum](https://github.com/krishj004/Leetcode_dsa/tree/master/0410-split-array-largest-sum) |
 | [0518-coin-change-ii](https://github.com/krishj004/Leetcode_dsa/tree/master/0518-coin-change-ii) |
 ## Math
 |  |
@@ -160,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0410-split-array-largest-sum](https://github.com/krishj004/Leetcode_dsa/tree/master/0410-split-array-largest-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/krishj004/Leetcode_dsa/tree/master/0560-subarray-sum-equals-k) |
 ## Knapsack Problem
 |  |
@@ -178,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/krishj004/Leetcode_dsa/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/krishj004/Leetcode_dsa/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/krishj004/Leetcode_dsa/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0410-split-array-largest-sum](https://github.com/krishj004/Leetcode_dsa/tree/master/0410-split-array-largest-sum) |
 | [0493-reverse-pairs](https://github.com/krishj004/Leetcode_dsa/tree/master/0493-reverse-pairs) |
 | [0540-single-element-in-a-sorted-array](https://github.com/krishj004/Leetcode_dsa/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/krishj004/Leetcode_dsa/tree/master/0704-binary-search) |
@@ -259,4 +263,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/krishj004/Leetcode_dsa/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+## Greedy
+|  |
+| ------- |
+| [0410-split-array-largest-sum](https://github.com/krishj004/Leetcode_dsa/tree/master/0410-split-array-largest-sum) |
 <!---LeetCode Topics End-->
